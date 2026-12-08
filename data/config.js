@@ -64,3 +64,9 @@ Kashan 💛`,
   finalMessage:
     "Another year older, another year more awesome. Here's to you, your dreams, and all the crazy memories we're still going to make. Love you bro! 🥳",
 };
+
+
+// GitHub Pages pe photos ke path theek karne ke liye — isay mat chhedna
+const base = process.env.NEXT_PUBLIC_BASE_PATH || "";
+config.photos = config.photos.map((p) => ({ ...p, src: base + p.src }));
+config.surprisePhoto = base + config.surprisePhoto;
